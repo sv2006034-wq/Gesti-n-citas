@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/modelo/Conexion.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/modelo/Usuario.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/modelo/Rol.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/login.jsp</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/registro.jsp</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/dashboard-admin.jsp</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/dao/UsuarioDAO.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/index.html</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/api/UsuarioResource.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/nbproject/project.properties</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/nbproject/private/private.properties</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/nbproject/private/private.xml</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/nbproject/project.xml</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/api/RolResource.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/api/AuthResource.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/api/ApplicationConfig.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/api/CORSFilter.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/WEB-INF/web.xml</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/logout.jsp</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/dao/CitaDAO.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/api/CitaResource.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/modelo/Cita.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/dashboard-paciente.jsp</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/api/LoginServlet.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/modelo/Reporte.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/dao/ReporteDAO.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/java/com/hospital/api/ReporteResource.java</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/dashboard-medico.jsp</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/src/conf/MANIFEST.MF</file>
+            <file>file:/C:/ProyectosJava/GestionUsuariosWeb/web/recuperar-password.jsp</file>
+        </group>
+    </open-files>
+</project-private>
